@@ -12,7 +12,7 @@ Abrir la carpeta raíz del proyecto en Visual Studio Code. El notebook y los mó
 
 ```text
 proyecto/
-├── main_etiquetado.ipynb
+├── tarea3_catalan_luciano.ipynb
 ├── README.md
 └── modulos/
     ├── __init__.py
